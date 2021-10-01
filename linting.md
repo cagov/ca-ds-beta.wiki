@@ -40,3 +40,5 @@ Run the second command to automatically fix everything eslint can do safely. Thi
 ```
 npm run lint:eslint:fix
 ```
+
+FYI if we setup linting at the repository root level with the same eslint config it will not run unless the similar eslint configs in contained directories package.json files are removed.
