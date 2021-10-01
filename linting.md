@@ -58,6 +58,21 @@ The docs will describe the reason for the rule and provide examples of valid and
 
 In this case there is also an object option we could use if we wanted to allow this operator in a specific use case where it is still safe.
 
+### Long lines in comments
+
+We have a few instances where we have long lines in our JSDoc comments at the start of components. This information is consumed by the wca-analyzer command run as explained in the component readme to generate custom-elements.json file. The custom-elements.json file follows a standard format so it can be used to power component galleries or to include your component in a larger cross design system component comparison tool.
+
+Splitting lines so that long comments span multiple lines does not cause problems with the custom-elements creation script, the line breaks get included with \n into the custom-element.json file.
+
+If splitting long comments is not desired we can tell eslint to skip sections by wrapping them in:
+```
+/*eslint-disable */
+```
+and
+```
+/*eslint-enable */
+```
+
 ## After fixing lint issues in an existing component
 
 You can test a component manually by running the following command at the root of the design-system repository:
@@ -74,7 +89,7 @@ The top link on the components/index.html page goes to the base-css switcher pag
 
 If you are checking in changes to a component you should bump the package version and publish the latest version to npm once code changes are approved. New package versions published to npm will result in dependabot notifications going out to all our repositories which have subscribed to updates. Dependabot will automatically open PRs to upgrade the packages with new versions available. It could be set to automatically merge these PRs when the update is a minor version signifying no breaking changes.
 
-## Extra information
+## Nested lint config conflicts
 
 FYI if we setup linting at the repository root level with the same eslint config it will not run unless the similar eslint configs in contained directories package.json files are removed.
 
