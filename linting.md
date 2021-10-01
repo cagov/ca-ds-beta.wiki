@@ -2,7 +2,7 @@ We want to lint all packages in this repository to conform to the open-wc eslint
 
 ## Adding linting
 
-To add linting to your module make the following modifiations to the package.json:
+To add linting to your module make the following modifications to the package.json:
 
 Add these lines to the script section
 ```
