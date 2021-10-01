@@ -1,5 +1,7 @@
 We want to lint all packages in this repository to conform to the open-wc eslint config. Every new component that includes javascript should have lint commands run against it. 
 
+## Adding linting
+
 To add linting to your module make the following modifiations to the package.json:
 
 Add these lines to the script section
@@ -41,4 +43,22 @@ Run the second command to automatically fix everything eslint can do safely. Thi
 npm run lint:eslint:fix
 ```
 
+## Fixing issues manually
+
+Issues that cannot be safely fixed automatically are flagged and must be fixed manually. Here is an example of an error:
+
+/components/accordion/src/index.js
+```
+  113:44  error  Unary operator '++' used                                                      no-plusplus
+```
+
+This eslint config does not allow use of the ++ operator. More information can be found by looking up the rule in the eslint config docs: <a href="https://eslint.org/docs/rules/no-plusplus">https://eslint.org/docs/rules/no-plusplus</a>
+
+The docs will describe the reason for the rule and provide examples of valid and invalid uses.
+
+In this case there is also an object option we could use if we wanted to allow this operator in a specific use case where it is still safe.
+
+## Extra information
+
 FYI if we setup linting at the repository root level with the same eslint config it will not run unless the similar eslint configs in contained directories package.json files are removed.
+
