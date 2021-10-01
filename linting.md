@@ -73,6 +73,10 @@ and
 /*eslint-enable */
 ```
 
+## eslintignore
+
+The example eslint scripts use .gitignore for the list of file patterns to ignore. We are generating and checking in a dist file for our components and we probably want to ignore that during linting because it produced duplicate errors. Modify the eslint command to reference a new .eslintignore file instead of .gitignore if a different set of patterns is needed, use the same gitignore format.
+
 ## After fixing lint issues in an existing component
 
 You can test a component manually by running the following command at the root of the design-system repository:
