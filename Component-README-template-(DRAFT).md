@@ -1,6 +1,6 @@
 # README template
 
-These files serve as guidance for setting up other California State government GitHub repositories.
+This file serves as guidance for creating documentation for design system components.
 
 ## 1. Identify the project
 
@@ -13,7 +13,7 @@ These files serve as guidance for setting up other California State government G
 - [ ] Use lowercase, dash-separated words without abbreviations
 - [ ] Cost & flexibility: While a github project can be renamed, once code goes into production, or teams start to learn names and use the names in work, it becomes VERY DIFFICULT to implement the change, and may have disatrous effects. Taking 5-15 minutes to get a team gut check on a name can save confusion, energy, and also make a better shared project. We are indicating lead engineers, contacts and dependent projects in our Github repo to help with this.
 
-Example: `github-repository-template`
+Example: `accordion`
 
 ### Project description
 
@@ -22,13 +22,13 @@ Example: `github-repository-template`
 - [ ] What does it do? (purpose, intent, why did we build this) 
 - [ ] What does it include? (features, data elements, etc) (Tips, if any)
 
-Example: `These files serve as guidance for setting up California State government GitHub repositories, especially for [@cagov](https://github.com/cagov). We set this up to help our team members get started, and to improve our overall quality of public code. The repo includes starter templates for github repos and github project issue templates.`
+Example: ``
 
 ## 2. Evaluate the project
 - [ ] What does this project do, (or not)? (1-2 sentences)
 - [ ] Short background - Why this government repo exists, link to POLICY.md, CHARTER.md or ORIGIN_STORY.md, LAND_ACKNOWLEDGEMENT.md if needed. (1-2 sentences)
 
-Example: `The templates in this repository are based on guidance from Write the Docs, the Office of Digital Innovation ([ODI](https://digital.ca.gov)) engineering team's experience with open source programming and team building, ODI's content teams feedback on content design, and government innovators recommendations on creating public source code. The State of California has [Vision 2023](), which encourages us all to work together, and we are embracing this initiative.`
+Example: ``
 
 ## 3. Use the project (once)
 - [ ] Prerequisites or requirements (Brief)
@@ -37,7 +37,7 @@ Example: `The templates in this repository are based on guidance from Write the 
 - [ ] If the project is very complex, link to docs or include system notes and overview in ARCHITECTURE.md
 - [ ] Determine the correct license (@TODO we need to share how to decide this)
 
-Example: `To create new GitHub repos with @cagov, you need to [@TODO]. To use this repo, simply refer to these templates when developing a new github repository, or clone and copy files into your project and adapt as needed. This information is shared under a [@TODO] license.`
+Example: ``
 
 ## 4. Engage with the project
 - [ ] Is this project still active, or recently updated? Major updates and changes should be summarized in CHANGELOG for versioned releases. 
@@ -49,7 +49,7 @@ Example: `To create new GitHub repos with @cagov, you need to [@TODO]. To use th
 - [ ] Who is working on this? Update CONTRIBUTORS.md
 - [ ] If it is actively managed as an open source project, update CONTRIBUTING.md
 
-Example: `This project started summer 2021 at the Office of Digital Innovation. Please see the CHANGELOG to track the evolution of the project. You can reach out to us at [@TODO]().If you have a feature or contribution, please submit an issue to this github repository.`
+Example: ``
 
 
 ## Tips
