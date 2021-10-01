@@ -18,7 +18,7 @@ Add this eslint config section after the scripts section:
     ]
   },
 ```
-ESLintConfig is a compilation of es-lint settings from several sources.
+ESLintConfig is a compilation of es-lint settings from several sources, as recommended by [open-wc eslint](https://open-wc.org/guides/tools/linting-and-formatting/).
 
 Make sure you have these dependencies in the devDependencies section:
 ```
