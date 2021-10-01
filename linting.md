@@ -1,4 +1,4 @@
-We want to lint all packages in this repository to conform to the open-wc eslint config. Every new component that includes javascript should have lint commands run against it. 
+We want to lint all packages in this repository to conform to the [open-wc eslint](https://open-wc.org/guides/tools/linting-and-formatting/) config. Every new component that includes javascript should have lint commands run against it. 
 
 ## Adding linting
 
