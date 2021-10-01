@@ -97,3 +97,7 @@ If you are checking in changes to a component you should bump the package versio
 
 FYI if we setup linting at the repository root level with the same eslint config it will not run unless the similar eslint configs in contained directories package.json files are removed.
 
+
+## conflicts with prettier
+
+I ran into some issues where this eslint config and prettier started fighting about formatting. Running them in the order seen in the components/menu/package.json solved these issues. These tools are both great, prettier covers way more than just javascript so we are using it by default in our IDEs and would like to run it pre-commit on all components just like we are doing with the menu component.
