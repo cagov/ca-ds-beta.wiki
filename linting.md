@@ -58,6 +58,22 @@ The docs will describe the reason for the rule and provide examples of valid and
 
 In this case there is also an object option we could use if we wanted to allow this operator in a specific use case where it is still safe.
 
+## After fixing lint issues in an existing component
+
+You can test a component manually by running the following command at the root of the design-system repository:
+```
+npm run start
+```
+This launches a local web server and loads the file at /components/index.html
+
+You can edit that file to add, remove or update links to individual component's preview.html pages. 
+
+The top link on the components/index.html page goes to the base-css switcher page at http://localhost:8000/components/base-css/preview.html which will display all components and allow toggling between different site's css variable files..
+
+^ These local browsing pages are primitive and will be replaced by better component gallery site when we have time
+
+If you are checking in changes to a component you should bump the package version and publish the latest version to npm once code changes are approved. New package versions published to npm will result in dependabot notifications going out to all our repositories which have subscribed to updates. Dependabot will automatically open PRs to upgrade the packages with new versions available. It could be set to automatically merge these PRs when the update is a minor version signifying no breaking changes.
+
 ## Extra information
 
 FYI if we setup linting at the repository root level with the same eslint config it will not run unless the similar eslint configs in contained directories package.json files are removed.
