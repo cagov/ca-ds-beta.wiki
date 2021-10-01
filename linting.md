@@ -10,7 +10,7 @@ Add these lines to the script section
     "lint:eslint:fix": "eslint --ext .js . --ignore-path .gitignore --fix"
 ```
 
-Add this eslint config section under the scripts section:
+Add this eslint config section after the scripts section:
 ```
   "eslintConfig": {
     "extends": [
@@ -18,6 +18,7 @@ Add this eslint config section under the scripts section:
     ]
   },
 ```
+ESLintConfig is a compilation of es-lint settings from several sources.
 
 Make sure you have these dependencies in the devDependencies section:
 ```
