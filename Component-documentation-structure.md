@@ -1,1 +1,0 @@
-Place to store our decisions about what structure our individual components will use.
