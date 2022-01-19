@@ -8,15 +8,14 @@ We are not experts, and like to fail fast if we didn’t get it right. This give
 
 If you have any questions as we go along, just ask them. I may not be able to answer right away, since we’re interested in how people do when they don’t have someone sitting next to them to help. But if you still have any questions when we’re done I’ll try to answer them then.
 
+The design system site: [designsystem.webstandards.ca.gov](https://designsystem.webstandards.ca.gov) contains information about using our components. 
 
-## Assumptions about testers
+Please give us some information about your current familiarity with the design system and any of the components.
+
+## Assumptions about testers and available tool
 
 - Familiarity with npm and Sass
 - General local web development experience
-
-## Before test time
-
-Please come to your session prepared with:
 
 - node/npm installed locally
 - a command line tool
@@ -66,7 +65,7 @@ npx http-server
 You should see a page with a working page feedback widget on it now
 
 
-## At the test
+## Alternate test
 
 All the information you need should be at  [designsystem.webstandards.ca.gov](https://designsystem.webstandards.ca.gov). Feel free to use any websites or development tools you would normally use to accomplish a task. 
 
