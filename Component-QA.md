@@ -11,9 +11,54 @@ This is not a test. There are no right/wrong answers. We want to understand all 
 
 Please come to your session prepared with:
 
-- a local web development environment you are comfortable with
 - node/npm installed locally
-- an existing web project or simple html page.
+- a command line tool
+
+## Starting from scratch
+
+
+- Open the command line
+
+Use the commands below to:
+	
+- Create a new directory, enter the new directory, initialize a new npm project
+- Install a component
+
+```
+mkdir ds-hello
+cd ds-hello
+npm init -y
+npm i @cagov/ds-feedback
+```
+
+Code for sample HTML page below:
+
+This includes a script tag to include a component's javascript without a build step:
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Design system hello</title>
+</head>
+<body>
+  <h1>Hi</h1>  
+
+<script type="module" src="node_modules/@cagov/ds-feedback/dist/index.js"></script>
+</body>
+</html>
+```
+
+You'll need to grab the sample markup from your component's readme page: https://designsystem.webstandards.ca.gov/components/feedback/readme/
+
+Back on the command line launch a local server with:
+
+```
+npx http-server
+```
+
+You should see a page with a working page feedback widget on it now
+
 
 ## At the test
 
