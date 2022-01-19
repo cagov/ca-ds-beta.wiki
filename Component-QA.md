@@ -12,7 +12,7 @@ The design system site: [designsystem.webstandards.ca.gov](https://designsystem.
 
 Please give us some information about your current familiarity with the design system and any of the components.
 
-## Assumptions about testers and available tool
+## Assumptions about testers and local tools
 
 - Familiarity with npm and Sass
 - General local web development experience
