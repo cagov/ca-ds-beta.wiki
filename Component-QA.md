@@ -1,5 +1,3 @@
-# Component QA
-
 Thank you for testing our design system components! We are at the very beginning of our formal roll out process so we appreciate your time, patience, and feedback on this initiative. 
 
 This is not a test. There are no right/wrong answers. We want to understand all frustrations, likes, and dislikes of this experience. 
