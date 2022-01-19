@@ -2,7 +2,14 @@ Thank you for testing our design system components! We are at the very beginning
 
 This is not a test. There are no right/wrong answers. We want to understand all frustrations, likes, and dislikes of this experience. 
 
-## Testers qualification
+We are testing the system, not you. You can’t do anything wrong. As you review the system I’m going to ask you to, as much as possible, try to think out loud: to say what you’re looking at, what you’re trying to do, and what you’re thinking. This will be a big help to us.
+ 
+We are not experts, and like to fail fast if we didn’t get it right. This gives us time to fix it. We value feedback on things that are not right or could be better if changed.
+
+If you have any questions as we go along, just ask them. I may not be able to answer right away, since we’re interested in how people do when they don’t have someone sitting next to them to help. But if you still have any questions when we’re done I’ll try to answer them then.
+
+
+## Assumptions about testers
 
 - Familiarity with npm and Sass
 - General local web development experience
@@ -15,7 +22,6 @@ Please come to your session prepared with:
 - a command line tool
 
 ## Starting from scratch
-
 
 - Open the command line
 
