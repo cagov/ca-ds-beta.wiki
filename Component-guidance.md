@@ -1,5 +1,3 @@
-# README template
-
 This file serves as guidance for creating documentation for design system components.
 
 ## 1. Identify the project
