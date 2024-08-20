@@ -4,7 +4,7 @@
 
 1. Create an [account](https://docs.npmjs.com/creating-a-new-npm-user-account) on to npmjs.com
 2. Set up two-factor authentication
-3. Tell an ODI admin (Zakiya is owner, Chach, Jon are Admins) and we will add you to the organization.
+3. Tell an @cagov admin and we will add you to the organization.
 
 ### Logging in to npm
 
@@ -28,7 +28,7 @@ npm publish --access public
 
 ### Versioning
 
-* Start brand new components using Semantic Versioning (semver) Example: 0.0.1.
+* Start brand new components using Semantic Versioning (semver) Example: `0.0.1`.
 
 ### Publishing beta versions
 
@@ -58,7 +58,7 @@ npm dist-tag add @cagov/your-package@1.0.4 latest
 
 ### Installing a package on a project
 
-* To use your new package in a project folder, you will need to install it in package.json.
+* To use your new package in a project folder, you will need to install it in `package.json`.
 
 ### Check for package updates on a project
 
