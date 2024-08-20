@@ -1,25 +1,25 @@
 ### Authentication (one-time only)
 
-1. Make sure you have [npm credentials and local machine authentication]().
-2. Make sure you have [AWS CLI credentials and local machine authentication]().
+1. Make sure you have [npm credentials and local machine authentication](https://github.com/cagov/design-system/wiki/How-to-publish-a-package-to-npm).
+2. Make sure you have [AWS CLI credentials and local machine authentication](https://github.com/cagov/design-system/wiki/AWS-cli).
 
 ### MAJOR Change Pre-flight Check
 
-1. Regression tests component in drought, cannabis, and/or covid19 as needed
+1. Regression test component in other sites as needed
 2. Document upgrade path
 3. Include broadband and other sites we know are using the code
 4. Draft communications (if necessary)
 
 ### All Change Pre-flight Check
 
-1. Review README
+1. Review `README`
 2. Review name and version number in package.json
 3. Review and fix all security vulnerabilities
 4. Test all scripts
-    1. build
-    2. html:preview
-    3. test
-5. Update CHANGELOG
+    1. `build`
+    2. `html:preview`
+    3. `test`
+5. Update `CHANGELOG`
 
 ### Publish
 
